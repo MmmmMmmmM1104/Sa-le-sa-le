@@ -367,10 +367,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   var CART_KEY = "gamdun_cart_v1";
   var CHANNEL_NAME = "gamdun_cart_sync_v1";
-  var DEFAULT_CART = [
-    { id: "mgex-strike-freedom", quantity: 1 },
-    { id: "hg-aerial-rebuild", quantity: 2 }
-  ];
+  var DEFAULT_CART = [];
   var memoryCart = null;
   var bc = null;
   try {
@@ -749,7 +746,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       if (!window.GamdunStore) {
         var CART_KEY = "gamdun_cart_v1";
         var CHANNEL_NAME = "gamdun_cart_sync_v1";
-        var DEFAULT_CART = [{ id: "mgex-strike-freedom", quantity: 1 }, { id: "hg-aerial-rebuild", quantity: 2 }];
+        var DEFAULT_CART = [];
         var FB_PRODUCTS = [
           { id: "mgex-strike-freedom", sku: "GD-MGEX-002", name: "MGEX 1/100 Strike Freedom Gundam", category: "MGEX", scale: "1/100", price: 3850000, originalPrice: 4200000, stock: 6, image: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000180177_1.jpg" },
           { id: "pg-unleashed-rx78", sku: "GD-PG-001", name: "PG Unleashed 1/60 RX-78-2 Gundam", category: "PG", scale: "1/60", price: 5950000, originalPrice: 6400000, stock: 3, image: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000153119_1.jpg" },
