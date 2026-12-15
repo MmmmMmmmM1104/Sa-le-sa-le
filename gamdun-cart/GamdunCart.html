@@ -1,0 +1,1119 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gamdun — Giỏ hàng của bạn</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D92B2B',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#8A000C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B50716',
+        'light-on-primary-container': '#FFF6F4',
+        'light-secondary': '#A43B35',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD6',
+        'light-on-secondary-container': '#741816',
+        'light-tertiary': '#004763',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006084',
+        'light-on-tertiary-container': '#F2F9FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E5EEFF',
+        'light-on-surface-variant': '#38485D',
+        'light-outline': '#68788F',
+        'light-outline-variant': '#B7C8E1',
+        'light-inverse-surface': '#0B1C30',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#FFB4AC',
+        'dark-primary': '#FFB4AC',
+        'dark-on-primary': '#690007',
+        'dark-primary-container': '#B50716',
+        'dark-on-primary-container': '#FFF6F4',
+        'dark-secondary': '#FFB4AC',
+        'dark-on-secondary': '#640B0D',
+        'dark-secondary-container': '#842420',
+        'dark-on-secondary-container': '#FF9990',
+        'dark-tertiary': '#8BCFF8',
+        'dark-on-tertiary': '#00344A',
+        'dark-tertiary-container': '#006084',
+        'dark-on-tertiary-container': '#F2F9FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#1B2B3F',
+        'dark-on-surface-variant': '#9CACC5',
+        'dark-outline': '#8292AA',
+        'dark-outline-variant': '#38485D',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#BD111A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>/**
+ * San_pham.js — Dữ liệu sản phẩm Gunpla & Tiện ích giỏ hàng cho cửa hàng Gamdun
+ * Danh mục hỗ trợ: SD, HG, MG, PG, MGEX
+ */
+(function (global) {
+  "use strict";
+
+  var DANH_MUC = ["Tất cả", "SD", "HG", "MG", "PG", "MGEX"];
+
+  var SAN_PHAM = [
+    {
+      id: "mgex-strike-freedom",
+      sku: "GD-MGEX-002",
+      name: "MGEX 1/100 Strike Freedom Gundam",
+      category: "MGEX",
+      scale: "1/100",
+      price: 3850000,
+      originalPrice: 4200000,
+      stock: 6,
+      badge: "Flagship",
+      image: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000180177_1.jpg",
+      fallbackImage: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000180177_1.jpg",
+      series: "Mobile Suit Gundam SEED Destiny",
+      releaseYear: 2022,
+      height: "19 cm",
+      runnerCount: 28,
+      difficulty: "Chuyên sâu",
+      description:
+        "Phiên bản Master Grade Extreme đỉnh cao với bộ khung xương mạ kim loại 3 sắc vàng khác nhau, cơ chế bung cánh Super DRAGOON đa tầng và chi tiết etching kim loại sắc nét.",
+      accessories: [
+        "2x High-Energy Beam Rifle",
+        "2x Beam Saber & Beam Shield",
+        "8x Super DRAGOON Wing Units",
+        "Decal nước & Etching kim loại",
+        "Giá đỡ tạo dáng chuyên dụng"
+      ]
+    },
+    {
+      id: "pg-unleashed-rx78",
+      sku: "GD-PG-001",
+      name: "PG Unleashed 1/60 RX-78-2 Gundam",
+      category: "PG",
+      scale: "1/60",
+      price: 5950000,
+      originalPrice: 6400000,
+      stock: 3,
+      badge: "Giới hạn",
+      image: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000153119_1.jpg",
+      fallbackImage: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000153119_1.jpg",
+      series: "Mobile Suit Gundam (UC 0079)",
+      releaseYear: 2020,
+      height: "30 cm",
+      runnerCount: 34,
+      difficulty: "Chuyên sâu",
+      description:
+        "Kiệt tác Perfect Grade kỷ niệm 40 năm Gunpla với cấu trúc lắp ráp 5 giai đoạn từ khung xương lõi đa trục đến giáp ngoài hợp kim và hệ thống đèn LED tích hợp.",
+      accessories: [
+        "Beam Rifle & Shield có nam châm",
+        "2x Beam Saber (kèm 1 thanh LED)",
+        "Core Fighter lắp rời",
+        "Bộ đèn LED ngực & mắt",
+        "Decal kim loại & Sticker 3D"
+      ]
+    },
+    {
+      id: "mg-barbatos",
+      sku: "GD-MG-104",
+      name: "MG 1/100 ASW-G-08 Gundam Barbatos",
+      category: "MG",
+      scale: "1/100",
+      price: 1290000,
+      originalPrice: 1450000,
+      stock: 14,
+      badge: "Bán chạy",
+      image: "https://p-bandai.com/files/seller-products/FSP0003197001/KyPuTCJYQCJb4quUESFA.jpg?w=720&h=720",
+      fallbackImage: "https://p-bandai.com/files/seller-products/FSP0003197001/KyPuTCJYQCJb4quUESFA.jpg?w=720&h=720",
+      series: "Iron-Blooded Orphans",
+      releaseYear: 2019,
+      height: "18.5 cm",
+      runnerCount: 16,
+      difficulty: "Trung bình",
+      description:
+        "Tái hiện trọn vẹn khung xương Gundam Frame với các xi-lanh thủy lực chuyển động thật ở vai, ngực và khớp gối, mang lại biên độ tạo dáng chiến đấu cực rộng.",
+      accessories: [
+        "Chùy Mace 300mm mở rộng",
+        "Trường kiếm Tachi",
+        "Pháo Smoothbore Gun 300mm",
+        "3 cặp bàn tay thay thế",
+        "Sticker & Marking Seal"
+      ]
+    },
+    {
+      id: "mg-sazabi-verka",
+      sku: "GD-MG-088",
+      name: "MG 1/100 MSN-04 Sazabi Ver.Ka",
+      category: "MG",
+      scale: "1/100",
+      price: 2350000,
+      originalPrice: 2550000,
+      stock: 5,
+      badge: "Ver.Ka",
+      image: "https://p-bandai.com/files/seller-products/FSP0002133002/Gw8LgQTCFHH0aMAnoBRc.jpg?w=720&h=720",
+      fallbackImage: "https://p-bandai.com/files/seller-products/FSP0002133002/Gw8LgQTCFHH0aMAnoBRc.jpg?w=720&h=720",
+      series: "Char's Counterattack",
+      releaseYear: 2013,
+      height: "23 cm",
+      runnerCount: 31,
+      difficulty: "Nâng cao",
+      description:
+        "Thiết kế bởi Hajime Katoki với giáp đỏ nhiều tông màu, các cửa tản nhiệt ẩn mở được toàn thân và 6 Funnel tách rời khỏi khoang lưng.",
+      accessories: [
+        "Beam Shot Rifle & Long Rifle",
+        "Beam Tomahawk & Shield",
+        "6x Funnel triển khai độc lập",
+        "Decal nước Ver.Ka đầy đủ"
+      ]
+    },
+    {
+      id: "hg-aerial-rebuild",
+      sku: "GD-HG-219",
+      name: "HG 1/144 Gundam Aerial Rebuild",
+      category: "HG",
+      scale: "1/144",
+      price: 490000,
+      originalPrice: 550000,
+      stock: 22,
+      badge: "Mới về",
+      image: "https://cdn.shopify.com/s/files/1/0268/6179/7421/files/153_5238_s_im48hvmg8vda1tng3tgwnxtsnb1e.jpg?v=1684617079",
+      fallbackImage: "https://cdn.shopify.com/s/files/1/0268/6179/7421/files/153_5238_s_im48hvmg8vda1tng3tgwnxtsnb1e.jpg?v=1684617079",
+      series: "The Witch from Mercury",
+      releaseYear: 2023,
+      height: "13 cm",
+      runnerCount: 9,
+      difficulty: "Cơ bản",
+      description:
+        "Phiên bản nâng cấp của Aerial với bộ giáp vai góc cạnh, phần ngực In-Mold Shell Unit phát sáng ấn tượng và khiên Escutcheon tách thành 11 GUND-BIT gắn lên thân.",
+      accessories: [
+        "Beam Rifle nòng dài gập gọn",
+        "Khiên Escutcheon 11 mảnh Bit",
+        "2x Beam Saber lưỡi xanh",
+        "Sticker ánh kim Shell Unit"
+      ]
+    },
+    {
+      id: "hg-destiny-spec2",
+      sku: "GD-HG-245",
+      name: "HGCE 1/144 Destiny Gundam Spec II",
+      category: "HG",
+      scale: "1/144",
+      price: 680000,
+      originalPrice: null,
+      stock: 11,
+      badge: "Hot",
+      image: "https://p-bandai.com/files/seller-products/FSP0002403001/RcoIJ9uJEkIckTczezQE.jpg?w=720&h=720",
+      fallbackImage: "https://p-bandai.com/files/seller-products/FSP0002403001/RcoIJ9uJEkIckTczezQE.jpg?w=720&h=720",
+      series: "Gundam SEED Freedom",
+      releaseYear: 2024,
+      height: "13.5 cm",
+      runnerCount: 12,
+      difficulty: "Cơ bản",
+      description:
+        "Mẫu HGCE tỷ lệ 1/144 với biên độ khớp kép linh hoạt, đi kèm hiệu ứng Wings of Light trong suốt và thanh đại kiếm Arondight sắc bén.",
+      accessories: [
+        "Đại kiếm Arondight Beam Sword",
+        "Pháo Beam Cannon tầm xa",
+        "Bộ hiệu ứng Wings of Light",
+        "Beam Shield & Flash Edge"
+      ]
+    },
+    {
+      id: "sd-ex-freedom",
+      sku: "GD-SD-012",
+      name: "SDEX Standard ZGMF-X10A Freedom",
+      category: "SD",
+      scale: "Non-scale",
+      price: 210000,
+      originalPrice: 240000,
+      stock: 30,
+      badge: "Dễ lắp",
+      image: "https://p-bandai.com/files/seller-products/FSP0002751001/Dy0UlQwcjAxMCNj6Fqqv.jpg",
+      fallbackImage: "https://p-bandai.com/files/seller-products/FSP0002751001/Dy0UlQwcjAxMCNj6Fqqv.jpg",
+      series: "Mobile Suit Gundam SEED",
+      releaseYear: 2016,
+      height: "8.5 cm",
+      runnerCount: 4,
+      difficulty: "Nhập môn",
+      description:
+        "Dòng Super Deformed tỷ lệ đầu to thân nhỏ dễ thương, lắp ráp không cần kìm cắt chuyên dụng, phù hợp cho người mới bắt đầu hoặc trưng bày bàn làm việc.",
+      accessories: [
+        "Lupus Beam Rifle",
+        "Khiên chống đạn & Beam Saber",
+        "Cơ chế kết hợp vũ khí cho HG"
+      ]
+    },
+    {
+      id: "sd-world-musha",
+      sku: "GD-SD-039",
+      name: "SDW Heroes Musha Gundam",
+      category: "SD",
+      scale: "Non-scale",
+      price: 260000,
+      originalPrice: null,
+      stock: 18,
+      badge: "SD World",
+      image: "https://cdn11.bigcommerce.com/s-r6jixyssca/images/stencil/1280x1280/products/71637/49108/BAN5066293__04075.1713467545.jpg?c=1",
+      fallbackImage: "https://cdn11.bigcommerce.com/s-r6jixyssca/images/stencil/1280x1280/products/71637/49108/BAN5066293__04075.1713467545.jpg?c=1",
+      series: "SD Gundam World Heroes",
+      releaseYear: 2022,
+      height: "9 cm",
+      runnerCount: 5,
+      difficulty: "Nhập môn",
+      description:
+        "Chiến binh Samurai khoác giáp đỏ viền vàng nổi bật với mũ Kabuto sừng trăng lưỡi liềm và thanh kiếm Katana khắc hoa văn tinh xảo.",
+      accessories: [
+        "Thanh kiếm Katana kèm vỏ",
+        "Giáp vai Samurai tháo rời",
+        "Sticker ánh kim chi tiết giáp"
+      ]
+    }
+  ];
+
+  var CART_KEY = "gamdun_cart_v1";
+  var CHANNEL_NAME = "gamdun_cart_sync_v1";
+  var DEFAULT_CART = [
+    { id: "mgex-strike-freedom", quantity: 1 },
+    { id: "hg-aerial-rebuild", quantity: 2 }
+  ];
+  var memoryCart = null;
+  var bc = null;
+  try {
+    if (typeof global.BroadcastChannel === "function") {
+      bc = new global.BroadcastChannel(CHANNEL_NAME);
+    }
+  } catch (e) {}
+
+  function cloneCart(list) {
+    return list.map(function (item) {
+      return { id: item.id, quantity: item.quantity };
+    });
+  }
+
+  function readUrlCart() {
+    try {
+      var params = new global.URLSearchParams(global.location.search);
+      var raw = params.get("cart");
+      if (raw) {
+        var parsed = JSON.parse(decodeURIComponent(raw));
+        if (Array.isArray(parsed)) return parsed;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function getCart() {
+    try {
+      var urlCart = readUrlCart();
+      if (urlCart) {
+        memoryCart = cloneCart(urlCart);
+        try { global.localStorage.setItem(CART_KEY, JSON.stringify(memoryCart)); } catch (e2) {}
+        return cloneCart(memoryCart);
+      }
+      var raw = global.localStorage.getItem(CART_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          memoryCart = cloneCart(parsed);
+          return cloneCart(parsed);
+        }
+      }
+      var seed = cloneCart(DEFAULT_CART);
+      global.localStorage.setItem(CART_KEY, JSON.stringify(seed));
+      memoryCart = cloneCart(seed);
+      return seed;
+    } catch (e) {
+      if (!memoryCart) memoryCart = cloneCart(DEFAULT_CART);
+      return cloneCart(memoryCart);
+    }
+  }
+
+  function notifyCartChanged(clean) {
+    try {
+      if (bc) bc.postMessage({ type: "cart-updated", cart: clean });
+    } catch (e) {}
+    try {
+      global.dispatchEvent(new global.CustomEvent("gamdun:cart-updated", { detail: clean }));
+    } catch (e) {}
+  }
+
+  function saveCart(items) {
+    var clean = items.filter(function (item) {
+      return item && item.id && item.quantity > 0;
+    });
+    memoryCart = cloneCart(clean);
+    try {
+      global.localStorage.setItem(CART_KEY, JSON.stringify(clean));
+    } catch (e) {
+      // Bỏ qua trong môi trường iframe sandbox
+    }
+    notifyCartChanged(clean);
+    return clean;
+  }
+
+  function subscribe(callback) {
+    if (typeof callback !== "function") return;
+    global.addEventListener("gamdun:cart-updated", function () {
+      callback(getCart());
+    });
+    global.addEventListener("storage", function (e) {
+      if (!e || e.key === CART_KEY) {
+        callback(getCart());
+      }
+    });
+    global.addEventListener("focus", function () {
+      callback(getCart());
+    });
+    global.addEventListener("pageshow", function () {
+      callback(getCart());
+    });
+    if (bc) {
+      bc.addEventListener("message", function (e) {
+        if (e && e.data && e.data.type === "cart-updated" && Array.isArray(e.data.cart)) {
+          memoryCart = cloneCart(e.data.cart);
+          try { global.localStorage.setItem(CART_KEY, JSON.stringify(memoryCart)); } catch (err) {}
+          callback(cloneCart(memoryCart));
+        }
+      });
+    }
+  }
+
+  function addToCart(productId, qty) {
+    var amount = Math.max(1, parseInt(qty, 10) || 1);
+    var product = getProductById(productId);
+    if (!product) return getCart();
+    var cart = getCart();
+    var found = false;
+    for (var i = 0; i < cart.length; i++) {
+      if (cart[i].id === productId) {
+        cart[i].quantity = Math.min(product.stock, cart[i].quantity + amount);
+        found = true;
+        break;
+      }
+    }
+    if (!found) {
+      cart.push({ id: productId, quantity: Math.min(product.stock, amount) });
+    }
+    return saveCart(cart);
+  }
+
+  function updateCartQty(productId, qty) {
+    var product = getProductById(productId);
+    var nextQty = parseInt(qty, 10) || 0;
+    var cart = getCart();
+    if (nextQty <= 0) {
+      return removeFromCart(productId);
+    }
+    var maxStock = product ? product.stock : 99;
+    var updated = cart.map(function (item) {
+      if (item.id === productId) {
+        return { id: item.id, quantity: Math.min(maxStock, nextQty) };
+      }
+      return item;
+    });
+    return saveCart(updated);
+  }
+
+  function removeFromCart(productId) {
+    var cart = getCart().filter(function (item) {
+      return item.id !== productId;
+    });
+    return saveCart(cart);
+  }
+
+  function getCartCount() {
+    return getCart().reduce(function (sum, item) {
+      return sum + (item.quantity || 0);
+    }, 0);
+  }
+
+  function getProductById(id) {
+    for (var i = 0; i < SAN_PHAM.length; i++) {
+      if (SAN_PHAM[i].id === id) return SAN_PHAM[i];
+    }
+    return SAN_PHAM[0];
+  }
+
+  function formatVND(amount) {
+    if (typeof amount !== "number") return "";
+    return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "₫";
+  }
+
+  global.DANH_MUC_SAN_PHAM = DANH_MUC;
+  global.SAN_PHAM = SAN_PHAM;
+  global.GamdunStore = {
+    getAll: function () {
+      return SAN_PHAM;
+    },
+    getByCategory: function (cat) {
+      if (!cat || cat === "Tất cả") return SAN_PHAM;
+      return SAN_PHAM.filter(function (p) {
+        return p.category === cat;
+      });
+    },
+    getById: getProductById,
+    getCart: getCart,
+    saveCart: saveCart,
+    addToCart: addToCart,
+    updateCartQty: updateCartQty,
+    removeFromCart: removeFromCart,
+    getCartCount: getCartCount,
+    formatVND: formatVND,
+    subscribe: subscribe
+  };
+})(window);
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+    }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Header (Shared App Shell) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../gamdun-storefront/GamdunStorefront.html" class="inline-flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <img src="../Logo.png" alt="Logo Gamdun" class="w-10 h-10 object-contain rounded-sm border border-light-outline-variant bg-light-surface-bright p-0.5">
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-none">GAMDUN</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">GUNPLA WORKSHOP</span>
+          </div>
+        </a>
+
+        <nav aria-label="Điều hướng chính" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../gamdun-storefront/GamdunStorefront.html" class="px-gutter-sm py-gutter-xs border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Cửa hàng</span>
+          </a>
+          <a href="../gamdun-product-detail/GamdunProductDetail.html" class="px-gutter-sm py-gutter-xs border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Chi tiết mẫu</span>
+          </a>
+          <a href="../gamdun-cart/GamdunCart.html" aria-current="page" class="px-gutter-sm py-gutter-xs border-b-2 border-light-primary text-light-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Giỏ hàng</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../gamdun-cart/GamdunCart.html" aria-label="Mở giỏ hàng" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-light-primary bg-light-surface-container-lowest transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">shopping_cart</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hidden sm:inline">Giỏ hàng</span>
+            <span id="header-cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-5 px-gutter-xs rounded-full bg-light-primary text-light-on-primary tabular-nums">
+              <span data-design-text-token="label-md" class="font-label text-label-md">0</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+            Giỏ hàng của bạn
+          </h1>
+          <p id="cart-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Cập nhật tự động khi bạn thêm hoặc điều chỉnh số lượng mô hình Gunpla.
+          </p>
+        </div>
+        <a href="../gamdun-storefront/GamdunStorefront.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-outline text-light-on-surface self-start">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Tiếp tục mua sắm</span>
+        </a>
+      </div>
+
+      <!-- Order Confirmation Banner -->
+      <div id="order-success-banner" hidden role="status" class="bg-light-surface-container-low border border-success rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-md text-success" aria-hidden="true">verified</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Đặt hàng thành công!</span>
+            <span id="order-code-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Content Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Cart Items + Quick Add -->
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <div id="cart-items-list" class="flex flex-col gap-gutter-md">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Empty Cart State -->
+          <div id="cart-empty" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-display-lg text-light-on-surface-variant" aria-hidden="true">shopping_cart_off</span>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Giỏ hàng đang trống</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Hãy chọn thêm mô hình SD, HG, MG, PG hoặc MGEX từ cửa hàng hoặc thêm nhanh bên dưới.
+            </p>
+            <a href="../gamdun-storefront/GamdunStorefront.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[40px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Về trang cửa hàng</span>
+            </a>
+          </div>
+
+          <!-- Quick Add from San_pham -->
+          <section class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Thêm nhanh từ danh mục</h2>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">San_pham.js</span>
+            </div>
+            <div id="quick-add-list" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+        </div>
+
+        <!-- Right: Order Summary -->
+        <aside class="lg:col-span-4">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+            <header class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-md">
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Tóm tắt đơn hàng</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Miễn phí vận chuyển cho đơn từ 1.500.000₫</p>
+            </header>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tạm tính (<span id="summary-count" class="tabular-nums">0</span> sản phẩm)</span>
+                <span id="summary-subtotal" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">0₫</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Phí vận chuyển</span>
+                <span id="summary-shipping" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">0₫</span>
+              </div>
+            </div>
+
+            <div class="border-t border-light-outline-variant pt-gutter-md flex items-baseline justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Tổng cộng</span>
+              <span id="summary-total" data-design-text-token="headline-md" class="font-mono text-headline-md text-light-primary font-bold tabular-nums">0₫</span>
+            </div>
+
+            <footer class="flex flex-col gap-gutter-sm">
+              <button id="checkout-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container disabled:opacity-50 disabled:cursor-not-allowed transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">payments</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Tiến hành đặt hàng</span>
+              </button>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+                Đóng gói chống sốc 3 lớp • Kiểm tra hàng khi nhận
+              </span>
+            </footer>
+          </article>
+        </aside>
+      </div>
+
+    </main>
+
+    <!-- Footer (Shared App Shell) -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant mt-section">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="../Logo.png" alt="Gamdun" class="w-6 h-6 object-contain">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            © 2026 Gamdun Gunpla Workshop • SD / HG / MG / PG / MGEX Chính hãng
+          </span>
+        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">
+          DATA: San_pham.js
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Kho ảnh sản phẩm lưu trực tiếp trên trang -->
+  <div hidden aria-hidden="true" id="product-image-registry">
+    <img data-product-img="mgex-strike-freedom" src="https://bandai-a.akamaihd.net/bc/img/model/xl/1000180177_1.jpg" alt>
+    <img data-product-img="pg-unleashed-rx78" src="https://bandai-a.akamaihd.net/bc/img/model/xl/1000153119_1.jpg" alt>
+    <img data-product-img="mg-barbatos" src="https://p-bandai.com/files/seller-products/FSP0003197001/KyPuTCJYQCJb4quUESFA.jpg?w=720&amp;h=720" alt>
+    <img data-product-img="mg-sazabi-verka" src="https://p-bandai.com/files/seller-products/FSP0002133002/Gw8LgQTCFHH0aMAnoBRc.jpg?w=720&amp;h=720" alt>
+    <img data-product-img="hg-aerial-rebuild" src="https://cdn.shopify.com/s/files/1/0268/6179/7421/files/153_5238_s_im48hvmg8vda1tng3tgwnxtsnb1e.jpg?v=1684617079" alt>
+    <img data-product-img="hg-destiny-spec2" src="https://p-bandai.com/files/seller-products/FSP0002403001/RcoIJ9uJEkIckTczezQE.jpg?w=720&amp;h=720" alt>
+    <img data-product-img="sd-ex-freedom" src="https://p-bandai.com/files/seller-products/FSP0002751001/Dy0UlQwcjAxMCNj6Fqqv.jpg" alt>
+    <img data-product-img="sd-world-musha" src="https://cdn11.bigcommerce.com/s-r6jixyssca/images/stencil/1280x1280/products/71637/49108/BAN5066293__04075.1713467545.jpg?c=1" alt>
+  </div>
+
+  <script>
+    (function () {
+      function getProductImgSrc(p) {
+        var el = document.querySelector('#product-image-registry img[data-product-img="' + p.id + '"]');
+        return el ? el.src : (p.fallbackImage || p.image);
+      }
+
+      if (!window.GamdunStore) {
+        var CART_KEY = "gamdun_cart_v1";
+        var CHANNEL_NAME = "gamdun_cart_sync_v1";
+        var DEFAULT_CART = [{ id: "mgex-strike-freedom", quantity: 1 }, { id: "hg-aerial-rebuild", quantity: 2 }];
+        var FB_PRODUCTS = [
+          { id: "mgex-strike-freedom", sku: "GD-MGEX-002", name: "MGEX 1/100 Strike Freedom Gundam", category: "MGEX", scale: "1/100", price: 3850000, originalPrice: 4200000, stock: 6, image: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000180177_1.jpg" },
+          { id: "pg-unleashed-rx78", sku: "GD-PG-001", name: "PG Unleashed 1/60 RX-78-2 Gundam", category: "PG", scale: "1/60", price: 5950000, originalPrice: 6400000, stock: 3, image: "https://bandai-a.akamaihd.net/bc/img/model/xl/1000153119_1.jpg" },
+          { id: "mg-barbatos", sku: "GD-MG-104", name: "MG 1/100 ASW-G-08 Gundam Barbatos", category: "MG", scale: "1/100", price: 1290000, originalPrice: 1450000, stock: 14, image: "https://p-bandai.com/files/seller-products/FSP0003197001/KyPuTCJYQCJb4quUESFA.jpg?w=720&h=720" },
+          { id: "mg-sazabi-verka", sku: "GD-MG-088", name: "MG 1/100 MSN-04 Sazabi Ver.Ka", category: "MG", scale: "1/100", price: 2350000, originalPrice: 2550000, stock: 5, image: "https://p-bandai.com/files/seller-products/FSP0002133002/Gw8LgQTCFHH0aMAnoBRc.jpg?w=720&h=720" },
+          { id: "hg-aerial-rebuild", sku: "GD-HG-219", name: "HG 1/144 Gundam Aerial Rebuild", category: "HG", scale: "1/144", price: 490000, originalPrice: 550000, stock: 22, image: "https://cdn.shopify.com/s/files/1/0268/6179/7421/files/153_5238_s_im48hvmg8vda1tng3tgwnxtsnb1e.jpg?v=1684617079" },
+          { id: "hg-destiny-spec2", sku: "GD-HG-245", name: "HGCE 1/144 Destiny Gundam Spec II", category: "HG", scale: "1/144", price: 680000, originalPrice: null, stock: 11, image: "https://p-bandai.com/files/seller-products/FSP0002403001/RcoIJ9uJEkIckTczezQE.jpg?w=720&h=720" },
+          { id: "sd-ex-freedom", sku: "GD-SD-012", name: "SDEX Standard ZGMF-X10A Freedom", category: "SD", scale: "Non-scale", price: 210000, originalPrice: 240000, stock: 30, image: "https://p-bandai.com/files/seller-products/FSP0002751001/Dy0UlQwcjAxMCNj6Fqqv.jpg" },
+          { id: "sd-world-musha", sku: "GD-SD-039", name: "SDW Heroes Musha Gundam", category: "SD", scale: "Non-scale", price: 260000, originalPrice: null, stock: 18, image: "https://cdn11.bigcommerce.com/s-r6jixyssca/images/stencil/1280x1280/products/71637/49108/BAN5066293__04075.1713467545.jpg?c=1" }
+        ];
+        var mem = null;
+        var bc = null;
+        try { if (typeof BroadcastChannel === "function") bc = new BroadcastChannel(CHANNEL_NAME); } catch (e) {}
+        function clone(arr) { return arr.map(function (i) { return { id: i.id, quantity: i.quantity }; }); }
+        function readUrlCart() {
+          try {
+            var params = new URLSearchParams(window.location.search);
+            var raw = params.get("cart");
+            if (raw) { var p = JSON.parse(decodeURIComponent(raw)); if (Array.isArray(p)) return p; }
+          } catch (e) {}
+          return null;
+        }
+        function readCart() {
+          try {
+            var urlCart = readUrlCart();
+            if (urlCart) { mem = clone(urlCart); try { localStorage.setItem(CART_KEY, JSON.stringify(mem)); } catch (e2) {} return clone(mem); }
+            var raw = localStorage.getItem(CART_KEY);
+            if (raw) { var p = JSON.parse(raw); if (Array.isArray(p)) { mem = clone(p); return clone(p); } }
+            var seed = clone(DEFAULT_CART);
+            localStorage.setItem(CART_KEY, JSON.stringify(seed));
+            mem = clone(seed);
+            return seed;
+          } catch (e) {
+            if (!mem) mem = clone(DEFAULT_CART);
+            return clone(mem);
+          }
+        }
+        function writeCart(items) {
+          var clean = items.filter(function (i) { return i && i.id && i.quantity > 0; });
+          mem = clone(clean);
+          try { localStorage.setItem(CART_KEY, JSON.stringify(clean)); } catch (e) {}
+          try { if (bc) bc.postMessage({ type: "cart-updated", cart: clean }); } catch (e) {}
+          try { window.dispatchEvent(new CustomEvent("gamdun:cart-updated", { detail: clean })); } catch (e) {}
+          return clean;
+        }
+        window.SAN_PHAM = FB_PRODUCTS;
+        window.GamdunStore = {
+          getAll: function () { return FB_PRODUCTS; },
+          getById: function (id) { return FB_PRODUCTS.find(function (p) { return p.id === id; }) || FB_PRODUCTS[0]; },
+          getCart: readCart,
+          saveCart: writeCart,
+          addToCart: function (id, q) {
+            var c = readCart();
+            var prod = FB_PRODUCTS.find(function (p) { return p.id === id; });
+            var max = prod ? prod.stock : 99;
+            var ex = c.find(function (i) { return i.id === id; });
+            if (ex) ex.quantity = Math.min(max, ex.quantity + (q || 1));
+            else c.push({ id: id, quantity: Math.min(max, q || 1) });
+            return writeCart(c);
+          },
+          updateCartQty: function (id, q) {
+            var c = readCart();
+            if (q <= 0) return writeCart(c.filter(function (i) { return i.id !== id; }));
+            return writeCart(c.map(function (i) { return i.id === id ? { id: id, quantity: q } : i; }));
+          },
+          removeFromCart: function (id) { return writeCart(readCart().filter(function (i) { return i.id !== id; })); },
+          getCartCount: function () { return readCart().reduce(function (s, i) { return s + (i.quantity || 0); }, 0); },
+          formatVND: function (n) { return typeof n === "number" ? n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "₫" : ""; },
+          subscribe: function (cb) {
+            if (typeof cb !== "function") return;
+            window.addEventListener("gamdun:cart-updated", function () { cb(readCart()); });
+            window.addEventListener("storage", function (e) { if (!e || e.key === CART_KEY) cb(readCart()); });
+            window.addEventListener("focus", function () { cb(readCart()); });
+            window.addEventListener("pageshow", function () { cb(readCart()); });
+            if (bc) {
+              bc.addEventListener("message", function (e) {
+                if (e && e.data && e.data.type === "cart-updated" && Array.isArray(e.data.cart)) {
+                  mem = clone(e.data.cart);
+                  try { localStorage.setItem(CART_KEY, JSON.stringify(mem)); } catch (err) {}
+                  cb(clone(mem));
+                }
+              });
+            }
+          }
+        };
+      }
+      var listEl = document.getElementById("cart-items-list");
+      var emptyEl = document.getElementById("cart-empty");
+      var quickAddEl = document.getElementById("quick-add-list");
+      var headerCartCount = document.getElementById("header-cart-count");
+      var summaryCount = document.getElementById("summary-count");
+      var summarySubtotal = document.getElementById("summary-subtotal");
+      var summaryShipping = document.getElementById("summary-shipping");
+      var summaryTotal = document.getElementById("summary-total");
+      var checkoutBtn = document.getElementById("checkout-btn");
+      var successBanner = document.getElementById("order-success-banner");
+      var orderCodeText = document.getElementById("order-code-text");
+
+      function renderCart() {
+        var cart = window.GamdunStore.getCart();
+        var totalCount = window.GamdunStore.getCartCount();
+        headerCartCount.querySelector("span").textContent = totalCount;
+        summaryCount.textContent = totalCount;
+
+        listEl.innerHTML = "";
+
+        if (cart.length === 0) {
+          emptyEl.hidden = false;
+          checkoutBtn.disabled = true;
+          summarySubtotal.textContent = "0₫";
+          summaryShipping.textContent = "0₫";
+          summaryTotal.textContent = "0₫";
+          renderQuickAdd(cart);
+          return;
+        }
+
+        emptyEl.hidden = true;
+        checkoutBtn.disabled = false;
+
+        var subtotal = 0;
+
+        cart.forEach(function (item) {
+          var product = window.GamdunStore.getById(item.id);
+          if (!product) return;
+          var lineTotal = product.price * item.quantity;
+          subtotal += lineTotal;
+
+          var row = document.createElement("article");
+          row.className = "bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md";
+
+          var left = document.createElement("div");
+          left.className = "flex items-center gap-gutter-md";
+
+          var detailMap = {
+            "mgex-strike-freedom": "../gamdun-product-detail/GamdunProductDetail.html",
+            "pg-unleashed-rx78": "../gamdun-detail-pg-unleashed-rx78/GamdunDetailPgUnleashedRx78.html",
+            "mg-barbatos": "../gamdun-detail-mg-barbatos/GamdunDetailMgBarbatos.html",
+            "mg-sazabi-verka": "../gamdun-detail-mg-sazabi-verka/GamdunDetailMgSazabiVerka.html",
+            "hg-aerial-rebuild": "../gamdun-detail-hg-aerial-rebuild/GamdunDetailHgAerialRebuild.html",
+            "hg-destiny-spec2": "../gamdun-detail-hg-destiny-spec2/GamdunDetailHgDestinySpec2.html",
+            "sd-ex-freedom": "../gamdun-detail-sd-ex-freedom/GamdunDetailSdExFreedom.html",
+            "sd-world-musha": "../gamdun-detail-sd-world-musha/GamdunDetailSdWorldMusha.html"
+          };
+          var detailUrl = (detailMap[product.id] || "../gamdun-product-detail/GamdunProductDetail.html") + "?id=" + encodeURIComponent(product.id);
+          var imgLink = document.createElement("a");
+          imgLink.href = detailUrl;
+          imgLink.className = "shrink-0 w-20 h-20 rounded border border-light-outline-variant bg-light-surface-container-low overflow-hidden";
+          var img = document.createElement("img");
+          img.src = getProductImgSrc(product);
+          img.alt = product.name;
+          img.className = "w-full h-full object-cover object-top";
+          imgLink.appendChild(img);
+
+          var info = document.createElement("div");
+          info.className = "flex flex-col gap-gutter-xs";
+
+          var meta = document.createElement("div");
+          meta.className = "flex items-center gap-gutter-sm";
+          var grade = document.createElement("span");
+          grade.setAttribute("data-design-text-token", "mono-sm");
+          grade.className = "font-mono text-mono-sm px-gutter-xs rounded-sm bg-light-tertiary text-light-on-tertiary";
+          grade.textContent = product.category;
+          var sku = document.createElement("span");
+          sku.setAttribute("data-design-text-token", "mono-sm");
+          sku.className = "font-mono text-mono-sm text-light-on-surface-variant";
+          sku.textContent = product.sku;
+          meta.appendChild(grade);
+          meta.appendChild(sku);
+
+          var titleLink = document.createElement("a");
+          titleLink.href = detailUrl;
+          titleLink.className = "hover:text-light-primary transition-colors duration-state-change";
+          var title = document.createElement("h3");
+          title.setAttribute("data-design-text-token", "title-md");
+          title.className = "font-title text-title-md text-light-on-surface";
+          title.textContent = product.name;
+          titleLink.appendChild(title);
+
+          var unitPrice = document.createElement("span");
+          unitPrice.setAttribute("data-design-text-token", "mono-sm");
+          unitPrice.className = "font-mono text-mono-sm text-light-on-surface-variant tabular-nums";
+          unitPrice.textContent = "Đơn giá: " + window.GamdunStore.formatVND(product.price);
+
+          info.appendChild(meta);
+          info.appendChild(titleLink);
+          info.appendChild(unitPrice);
+          left.appendChild(imgLink);
+          left.appendChild(info);
+
+          var right = document.createElement("div");
+          right.className = "flex items-center justify-between sm:justify-end gap-gutter-md";
+
+          // Stepper
+          var stepper = document.createElement("div");
+          stepper.setAttribute("role", "group");
+          stepper.setAttribute("aria-label", "Số lượng " + product.name);
+          stepper.setAttribute("data-component-id", "stepper-standard");
+          stepper.setAttribute("data-component-type", "stepper");
+          stepper.setAttribute("data-component-variant", "standard");
+          stepper.className = "inline-flex items-center border border-light-outline-variant rounded bg-light-surface-container-lowest";
+
+          var decBtn = document.createElement("button");
+          decBtn.type = "button";
+          decBtn.setAttribute("aria-label", "Giảm số lượng");
+          decBtn.disabled = item.quantity <= 1;
+          decBtn.className = "w-9 h-9 inline-flex items-center justify-center text-light-on-surface-variant disabled:opacity-40 hover:bg-light-surface-container-low";
+          var decIcon = document.createElement("span");
+          decIcon.className = "material-symbols-outlined text-title-md";
+          decIcon.setAttribute("aria-hidden", "true");
+          decIcon.textContent = "remove";
+          decBtn.appendChild(decIcon);
+          decBtn.addEventListener("click", function () {
+            window.GamdunStore.updateCartQty(product.id, item.quantity - 1);
+            renderCart();
+          });
+
+          var qtyInput = document.createElement("input");
+          qtyInput.type = "number";
+          qtyInput.min = "1";
+          qtyInput.max = String(product.stock);
+          qtyInput.value = String(item.quantity);
+          qtyInput.setAttribute("aria-label", "Số lượng");
+          qtyInput.className = "w-11 h-9 text-center border-0 bg-transparent font-mono text-mono-md text-light-on-surface tabular-nums focus:ring-0";
+          qtyInput.addEventListener("change", function (e) {
+            var v = parseInt(e.target.value, 10) || 1;
+            window.GamdunStore.updateCartQty(product.id, Math.max(1, v));
+            renderCart();
+          });
+
+          var incBtn = document.createElement("button");
+          incBtn.type = "button";
+          incBtn.setAttribute("aria-label", "Tăng số lượng");
+          incBtn.disabled = item.quantity >= product.stock;
+          incBtn.className = "w-9 h-9 inline-flex items-center justify-center text-light-on-surface disabled:opacity-40 hover:bg-light-surface-container-low";
+          var incIcon = document.createElement("span");
+          incIcon.className = "material-symbols-outlined text-title-md";
+          incIcon.setAttribute("aria-hidden", "true");
+          incIcon.textContent = "add";
+          incBtn.appendChild(incIcon);
+          incBtn.addEventListener("click", function () {
+            window.GamdunStore.updateCartQty(product.id, item.quantity + 1);
+            renderCart();
+          });
+
+          stepper.appendChild(decBtn);
+          stepper.appendChild(qtyInput);
+          stepper.appendChild(incBtn);
+
+          var lineTotalEl = document.createElement("span");
+          lineTotalEl.setAttribute("data-design-text-token", "mono-md");
+          lineTotalEl.className = "font-mono text-mono-md text-light-primary tabular-nums min-w-[110px] text-right";
+          lineTotalEl.textContent = window.GamdunStore.formatVND(lineTotal);
+
+          var delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.setAttribute("aria-label", "Xóa " + product.name);
+          delBtn.setAttribute("data-component-id", "button-icon");
+          delBtn.setAttribute("data-component-type", "button");
+          delBtn.setAttribute("data-component-variant", "icon");
+          delBtn.className = "inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:text-light-primary hover:border-light-primary transition-colors duration-state-change";
+          var delIcon = document.createElement("span");
+          delIcon.className = "material-symbols-outlined text-title-md";
+          delIcon.setAttribute("aria-hidden", "true");
+          delIcon.textContent = "delete";
+          delBtn.appendChild(delIcon);
+          delBtn.addEventListener("click", function () {
+            window.GamdunStore.removeFromCart(product.id);
+            renderCart();
+          });
+
+          right.appendChild(stepper);
+          right.appendChild(lineTotalEl);
+          right.appendChild(delBtn);
+
+          row.appendChild(left);
+          row.appendChild(right);
+          listEl.appendChild(row);
+        });
+
+        var shipping = subtotal >= 1500000 ? 0 : 35000;
+        summarySubtotal.textContent = window.GamdunStore.formatVND(subtotal);
+        summaryShipping.textContent = shipping === 0 ? "Miễn phí" : window.GamdunStore.formatVND(shipping);
+        summaryTotal.textContent = window.GamdunStore.formatVND(subtotal + shipping);
+
+        renderQuickAdd(cart);
+      }
+
+      function renderQuickAdd(cart) {
+        var inCartIds = cart.map(function (c) { return c.id; });
+        var suggestions = window.SAN_PHAM.filter(function (p) {
+          return inCartIds.indexOf(p.id) === -1;
+        }).slice(0, 2);
+        if (suggestions.length === 0) {
+          suggestions = window.SAN_PHAM.slice(0, 2);
+        }
+
+        quickAddEl.innerHTML = "";
+        suggestions.forEach(function (p) {
+          var box = document.createElement("div");
+          box.className = "bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-sm flex items-center justify-between gap-gutter-sm";
+
+          var left = document.createElement("div");
+          left.className = "flex items-center gap-gutter-sm min-w-0";
+          var img = document.createElement("img");
+          img.src = getProductImgSrc(p);
+          img.alt = p.name;
+          img.className = "w-12 h-12 rounded object-cover object-top border border-light-outline-variant shrink-0";
+          var txt = document.createElement("div");
+          txt.className = "flex flex-col min-w-0";
+          var name = document.createElement("span");
+          name.setAttribute("data-design-text-token", "label-md");
+          name.className = "font-label text-label-md text-light-on-surface truncate";
+          name.textContent = p.name;
+          var price = document.createElement("span");
+          price.setAttribute("data-design-text-token", "mono-sm");
+          price.className = "font-mono text-mono-sm text-light-primary tabular-nums";
+          price.textContent = p.category + " • " + window.GamdunStore.formatVND(p.price);
+          txt.appendChild(name);
+          txt.appendChild(price);
+          left.appendChild(img);
+          left.appendChild(txt);
+
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "shrink-0 px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change";
+          var btnSpan = document.createElement("span");
+          btnSpan.setAttribute("data-design-text-token", "label-md");
+          btnSpan.className = "font-label text-label-md";
+          btnSpan.textContent = "+ Thêm";
+          btn.appendChild(btnSpan);
+          btn.addEventListener("click", function () {
+            window.GamdunStore.addToCart(p.id, 1);
+            successBanner.hidden = true;
+            renderCart();
+          });
+
+          box.appendChild(left);
+          box.appendChild(btn);
+          quickAddEl.appendChild(box);
+        });
+      }
+
+      checkoutBtn.addEventListener("click", function () {
+        var code = "GD-" + Math.floor(100000 + Math.random() * 900000);
+        orderCodeText.textContent = "Mã đơn hàng " + code + " đã được ghi nhận. Gamdun sẽ liên hệ xác nhận trong 15 phút.";
+        successBanner.hidden = false;
+        window.GamdunStore.saveCart([]);
+        renderCart();
+      });
+
+      var isRendering = false;
+      function safeRenderCart() {
+        if (isRendering) return;
+        isRendering = true;
+        try { renderCart(); } finally { isRendering = false; }
+      }
+
+      if (window.GamdunStore.subscribe) {
+        window.GamdunStore.subscribe(safeRenderCart);
+      }
+
+      safeRenderCart();
+    })();
+  </script>
+
+
+</body></html>
